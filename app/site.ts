@@ -3,7 +3,7 @@ export const site = {
   shortName: "Workforce Engineering",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://workforceengineeringlimited.com",
   description:
-    "Ghanaian engineering and construction firm in Accra, established in 2013. Road and building construction, civil engineering, real estate development, transportation and consultancy.",
+    "Ghanaian engineering and construction firm in Accra, established in 2013. Road and building construction, civil engineering, real estate development, transportation, supply of goods and consultancy services.",
   tagline: "Engineering progress. Building the future.",
   email: "workforceengineeringlimited@gmail.com",
   phone: "+233547016610",

@@ -2,12 +2,13 @@ import Link from "next/link";
 import Image from "next/image";
 import { Motion } from "./motion";
 
-type Page = "about" | "what-we-do" | "projects";
+type Page = "about" | "what-we-do" | "projects" | "philanthropy";
 
 const links: { id: Page; href: string; label: string }[] = [
   { id: "about", href: "/", label: "About us" },
   { id: "what-we-do", href: "/what-we-do", label: "What we do" },
   { id: "projects", href: "/projects", label: "Projects" },
+  { id: "philanthropy", href: "/philanthropy", label: "Philanthropy" },
 ];
 
 export function Header({ current }: { current: Page }) {

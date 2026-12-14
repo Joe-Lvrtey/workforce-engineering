@@ -6,7 +6,7 @@ import { Footer } from "../footer";
 import { delay } from "../delay";
 
 const description =
-  "Road construction, building construction, civil engineering, real estate development, transportation and consultancy from Workforce Engineering Limited in Accra, Ghana.";
+  "Road construction, building construction, civil engineering, real estate development, transportation, supply of goods and consultancy from Workforce Engineering Limited in Accra, Ghana.";
 
 export const metadata: Metadata = {
   title: "What We Do",
@@ -27,7 +27,8 @@ const services = [
   { id: "03", title: "Civil engineering", lead: "We lay the groundwork, literally.", body: "Site preparation, earthworks, culverts and drainage, water and utility installation. The unseen work that decides whether a project lasts.", points: ["Earthworks & site preparation", "Culverts & storm drainage", "Water & utility installation"] },
   { id: "04", title: "Real estate development", lead: "Developments planned to be lived in.", body: "We take development projects from land and feasibility through design and construction, with one team responsible for the result.", points: ["Feasibility & planning", "Design coordination", "Construction & delivery"] },
   { id: "05", title: "Transportation services", lead: "The right equipment, where it's needed.", body: "We move plant, materials and equipment safely to and between sites, keeping projects supplied and on programme.", points: ["Haulage of materials", "Plant & equipment movement", "Site logistics support"] },
-  { id: "06", title: "Consultancy & project management", lead: "We plan the build before we build.", body: "Estimates, programmes and risks are worked out early. On site, we supervise quality and progress so clients always know where their project stands.", points: ["Estimating & scheduling", "Site supervision & inspection", "Risk & quality management"] },
+  { id: "06", title: "Supply of goods", lead: "The right materials, delivered on time.", body: "We source and supply construction materials, equipment and general goods to clients and projects, checked for quality and delivered where and when they are needed.", points: ["Construction materials", "Equipment & tools", "General goods & procurement"] },
+  { id: "07", title: "Consultancy & project management", lead: "We plan the build before we build.", body: "Estimates, programmes and risks are worked out early. On site, we supervise quality and progress so clients always know where their project stands.", points: ["Estimating & scheduling", "Site supervision & inspection", "Risk & quality management"] },
 ];
 
 const reasons = [
@@ -40,7 +41,7 @@ const reasons = [
 const figures: { value: string; count?: number; suffix?: string; label: string }[] = [
   { value: "2013", label: "Founded in Accra" },
   { value: "13+", count: 13, suffix: "+", label: "Years building in Ghana" },
-  { value: "6", count: 6, suffix: "", label: "Service lines, one team" },
+  { value: "7", count: 7, suffix: "", label: "Service lines, one team" },
   { value: "4", count: 4, suffix: "", label: "Stages, plan to handover" },
 ];
 

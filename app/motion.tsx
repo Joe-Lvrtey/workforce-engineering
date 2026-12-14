@@ -21,7 +21,7 @@ export function Motion() {
       const tick = (now: number) => {
         const t = Math.min(1, (now - start) / duration);
         const eased = 1 - Math.pow(1 - t, 3);
-        el.textContent = `${Math.round(target * eased)}${suffix}`;
+        el.textContent = `${Math.round(target * eased).toLocaleString("en-GB")}${suffix}`;
         if (t < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);

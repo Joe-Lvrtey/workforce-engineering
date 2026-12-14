@@ -61,7 +61,7 @@ const organizationJsonLd = {
   telephone: site.phone,
   address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: site.country },
   areaServed: { "@type": "Country", name: "Ghana" },
-  knowsAbout: ["Road construction", "Building construction", "Civil engineering", "Real estate development", "Transportation services", "Construction consultancy"],
+  knowsAbout: ["Road construction", "Building construction", "Civil engineering", "Real estate development", "Transportation services", "Supplies", "Construction consultancy Services"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

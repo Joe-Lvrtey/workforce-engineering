@@ -91,9 +91,22 @@
 .page-hero-shade{background:linear-gradient(rgba(176,96,40,.14),rgba(176,96,40,.14)),linear-gradient(90deg,rgba(30,26,22,.9) 0%,rgba(30,26,22,.62) 45%,rgba(30,26,22,.15) 100%),linear-gradient(0deg,rgba(30,26,22,.45),transparent 45%)}
 .page-hero-image{filter:sepia(.22) saturate(1.05) contrast(1.05)}
 .page-hero-content{border-left:4px solid var(--orange);padding-left:24px}
-.services-hero,.projects-hero{height:560px}
+.services-hero,.projects-hero,.philanthropy-hero{height:560px}
 .services-hero .page-hero-image{background-image:url('/earthworks.jpg');background-position:center 45%}
 .projects-hero .page-hero-image{background-image:url('/accra-roadworks.jpg');background-position:center 62%}
+.philanthropy-hero .page-hero-image{background-image:url('/community-hand-pump.jpg');background-position:center 55%}
+.cta-note{font-size:16px;line-height:1.7;color:#6d706a;max-width:560px;margin:-8px auto 30px}
+.field-gallery{padding:90px 0 70px}
+.field-gallery .sectors-heading{margin-bottom:40px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
+.gallery-item{margin:0;position:relative;overflow:hidden;background:#e6ddcf}
+.gallery-item img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-item figcaption{position:absolute;left:12px;bottom:12px;background:rgba(30,26,22,.78);color:#f3efe7;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px}
+.gallery-note{font-size:12px;color:#8d877b;margin:16px 0 0}
+@media(max-width:800px){.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}}
+@media(max-width:500px){.gallery-grid{grid-template-columns:1fr;grid-auto-rows:240px}}
+.photo-credits{padding-bottom:40px}.photo-credits p{font-size:11px;line-height:1.7;color:#8d877b;margin:0}.photo-credits a{text-decoration:underline}
 
 /* Statement + figures */
 .statement{padding-top:104px;padding-bottom:92px;display:grid;grid-template-columns:1fr 2fr;gap:85px}
@@ -155,6 +168,7 @@
 .project-media:hover img{transform:scale(1.04)}
 .project-media-portrait{max-width:440px;justify-self:center;width:100%}
 .project-media-portrait img{aspect-ratio:2/3}
+.ceo-photo img{aspect-ratio:4/5;object-position:center top}
 .project-media figcaption{position:absolute;left:14px;bottom:14px;background:rgba(30,26,22,.78);color:#f3efe7;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px}
 .project-copy .eyebrow{margin-bottom:16px}
 .project-copy .eyebrow i{font-style:normal;color:#8d877b;letter-spacing:.14em}
@@ -185,4 +199,4 @@ html.motion [data-reveal].is-visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 @media(max-width:900px){.statement{gap:40px}.figures-grid{grid-template-columns:repeat(2,1fr);row-gap:36px}.sector-grid{grid-template-columns:1fr 1fr}.reason-grid,.stage-track{grid-template-columns:1fr 1fr}.stage-track{row-gap:40px}.stage-track:before{display:none}.project-inner{gap:40px}}
-@media(max-width:650px){.site-header .brand img{width:200px}.brand-footer img{width:200px}.site-header nav a,.site-header nav span{font-size:13px}.services-hero,.projects-hero{height:480px}.page-hero-content{padding-left:17px}.statement{display:block;padding-top:68px;padding-bottom:64px}.statement h2,.sectors-heading h2,.reasons-heading h2{font-size:34px}.statement p{font-size:16px}.figures{padding:44px 0}.figure strong{font-size:42px}.sectors{padding:68px 0 72px}.sector-grid,.reason-grid,.stage-track{grid-template-columns:1fr}.offering{padding:40px 0}.offering-main h2{font-size:26px}.offering-main>p:not(.eyebrow){font-size:15px}.reasons,.stages{padding:68px 0 72px}.project-row{padding:56px 0}.project-inner,.project-row-flip .project-inner{grid-template-columns:1fr;gap:28px}.project-row-flip .project-media{order:0}.project-copy h2{font-size:30px}.project-media-portrait{max-width:none}.project-media-portrait img{aspect-ratio:4/5}.cta-actions{flex-direction:column;gap:22px}}
+@media(max-width:650px){.site-header .brand img{width:200px}.brand-footer img{width:200px}.site-header nav a,.site-header nav span{font-size:13px}.services-hero,.projects-hero,.philanthropy-hero{height:480px}.page-hero-content{padding-left:17px}.statement{display:block;padding-top:68px;padding-bottom:64px}.statement h2,.sectors-heading h2,.reasons-heading h2{font-size:34px}.statement p{font-size:16px}.figures{padding:44px 0}.figure strong{font-size:42px}.sectors{padding:68px 0 72px}.sector-grid,.reason-grid,.stage-track{grid-template-columns:1fr}.offering{padding:40px 0}.offering-main h2{font-size:26px}.offering-main>p:not(.eyebrow){font-size:15px}.reasons,.stages{padding:68px 0 72px}.project-row{padding:56px 0}.project-inner,.project-row-flip .project-inner{grid-template-columns:1fr;gap:28px}.project-row-flip .project-media{order:0}.project-copy h2{font-size:30px}.project-media-portrait{max-width:none}.project-media-portrait img{aspect-ratio:4/5}.cta-actions{flex-direction:column;gap:22px}}
