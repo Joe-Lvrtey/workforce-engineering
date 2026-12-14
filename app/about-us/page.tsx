@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 };
 
 const ceo = {
-  name: "Saeed",
+  name: "Ing. Bisarat Ahmed Saeed",
+  shortName: "Ing. Saeed",
   title: "Chief Executive Officer",
   years: "20",
 };
@@ -47,7 +48,7 @@ export default function AboutUs() {
         <div className="project-copy" data-reveal style={delay(120)}>
           <p className="eyebrow">MEET OUR CEO</p>
           <h2>{ceo.name}</h2>
-          <p>{ceo.name} is an engineer with over {ceo.years} years of experience in road, building and civil engineering works across Ghana. He founded Workforce Engineering in 2013 with a simple idea: clients deserve a contractor who says what they will do, and then does it.</p>
+          <p>{ceo.shortName} is an engineer with over {ceo.years} years of experience in road, building and civil engineering works across Ghana. He founded Workforce Engineering in 2013 with a simple idea: clients deserve a contractor who says what they will do, and then does it.</p>
           <p>He is known on site for his technical competence and attention to detail, and for staying close to every project from first survey to final handover. Under his leadership the company has grown from city construction into community projects that bring schools and health facilities to rural Ghana.</p>
           <ul><li><span>↗</span>Engineer with {ceo.years}+ years in construction</li><li><span>↗</span>Hands-on supervision on every project</li><li><span>↗</span>A record of delivering what is promised</li></ul>
         </div>
